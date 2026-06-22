@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>استایل شیک گالری</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">SS</div>
+      <div>
+        <h1 data-i18n="brand">استایل شیک گالری</h1>
+        <p data-i18n="tagline">فروشگاه حرفه‌ای لباس</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#home" data-i18n="home">خانه</a>
+      <a href="#profile" data-i18n="profile">صفحه شخصی</a>
+      <a href="#tshirt" data-i18n="tshirt">تیشرت</a>
+      <a href="#pants" data-i18n="pants">شلوار</a>
+      <a href="#set" data-i18n="set">ست تیشرت شلوار</a>
+      <a href="#couple" data-i18n="couple">ست کاپلی</a>
+      <a href="#cart" data-i18n="cart">سبد خرید</a>
+      <a href="#poll" data-i18n="poll">نظرسنجی</a>
+    </nav>
+
+    <div class="lang-switch">
+      <button class="lang-btn active" data-lang="fa">فارسی</button>
+      <button class="lang-btn" data-lang="en">English</button>
+      <button class="lang-btn" data-lang="tr">Türkçe</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h2 data-i18n="heroTitle">استایل شیک گالری</h2>
+        <p data-i18n="heroText">مجموعه‌ای حرفه‌ای از لباس‌های شیک با طراحی مدرن و دسترسی سریع.</p>
+        <div class="hero-actions">
+          <a href="#tshirt" class="btn" data-i18n="shopNow">مشاهده محصولات</a>
+          <a href="#cart" class="btn outline" data-i18n="viewCart">رفتن به سبد خرید</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3 data-i18n="featured">ویژه امروز</h3>
+        <p data-i18n="featuredText">به‌روزرسانی سریع محصولات، نمایش عکس، و تجربه خرید حرفه‌ای.</p>
+      </div>
+    </section>
+
+    <section id="profile" class="section">
+      <h2 data-i18n="profile">صفحه شخصی</h2>
+      <div class="profile-box">
+        <div class="avatar">A</div>
+        <div>
+          <p><strong data-i18n="name">نام فروشگاه:</strong> استایل شیک گالری</p>
+          <p><strong data-i18n="support">پشتیبانی:</strong> 24/7</p>
+          <p><strong data-i18n="delivery">ارسال:</strong> سریع و مطمئن</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tshirt" class="section">
+      <div class="section-head">
+        <h2 data-i18n="tshirt">تیشرت</h2>
+        <label class="upload">
+          <span data-i18n="uploadImg">تغییر عکس</span>
+          <input type="file" accept="image/*" onchange="previewImage(event,'tshirt-img')" />
+        </label>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <img id="tshirt-img" src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80" alt="tshirt">
+          <h3>Classic T-Shirt</h3>
+          <p>450,000 تومان</p>
+          <button class="add-cart" data-name="T-Shirt" data-price="450000" data-img="tshirt-img" data-i18n="addToCart">افزودن به سبد خرید</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="pants" class="section">
+      <div class="section-head">
+        <h2 data-i18n="pants">شلوار</h2>
+        <label class="upload">
+          <span data-i18n="uploadImg">تغییر عکس</span>
+          <input type="file" accept="image/*" onchange="previewImage(event,'pants-img')" />
+        </label>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <img id="pants-img" src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80" alt="pants">
+          <h3>Blue Jeans</h3>
+          <p>780,000 تومان</p>
+          <button class="add-cart" data-name="Pants" data-price="780000" data-img="pants-img" data-i18n="addToCart">افزودن به سبد خرید</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="set" class="section">
+      <div class="section-head">
+        <h2 data-i18n="set">ست تیشرت شلوار</h2>
+        <label class="upload">
+          <span data-i18n="uploadImg">تغییر عکس</span>
+          <input type="file" accept="image/*" onchange="previewImage(event,'set-img')" />
+        </label>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <img id="set-img" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="set">
+          <h3>Matching Set</h3>
+          <p>1,200,000 تومان</p>
+          <button class="add-cart" data-name="T-Shirt & Pants Set" data-price="1200000" data-img="set-img" data-i18n="addToCart">افزودن به سبد خرید</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="couple" class="section">
+      <div class="section-head">
+        <h2 data-i18n="couple">ست کاپلی</h2>
+        <label class="upload">
+          <span data-i18n="uploadImg">تغییر عکس</span>
+          <input type="file" accept="image/*" onchange="previewImage(event,'couple-img')" />
+        </label>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <img id="couple-img" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="couple set">
+          <h3>Couple Style</h3>
+          <p>1,450,000 تومان</p>
+          <button class="add-cart" data-name="Couple Set" data-price="1450000" data-img="couple-img" data-i18n="addToCart">افزودن به سبد خرید</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="cart" class="section cart-section">
+      <h2 data-i18n="cart">سبد خرید</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <p><strong data-i18n="total">مجموع:</strong> <span id="cart-total">0</span> تومان</p>
+        <button class="btn danger" id="clear-cart" data-i18n="clearCart">خالی کردن سبد</button>
+      </div>
+    </section>
+
+    <section id="poll" class="section">
+      <h2 data-i18n="poll">نظرسنجی</h2>
+      <form id="poll-form" class="poll-box">
+        <p data-i18n="pollQuestion">کدام دسته را بیشتر دوست دارید؟</p>
+        <label><input type="radio" name="vote" value="تیشرت"> تیشرت</label>
+        <label><input type="radio" name="vote" value="شلوار"> شلوار</label>
+        <label><input type="radio" name="vote" value="ست تیشرت شلوار"> ست تیشرت شلوار</label>
+        <label><input type="radio" name="vote" value="ست کاپلی"> ست کاپلی</label>
+        <button type="submit" class="btn" data-i18n="submitVote">ثبت نظر</button>
+      </form>
+      <p id="poll-result" class="poll-result"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 استایل شیک گالری</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
